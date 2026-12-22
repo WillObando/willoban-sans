@@ -26,13 +26,23 @@ La RC2 incluye 31 ejemplos de idioma y cero tachado opcional. Abre [la comparaci
 
 ## Build / Compilación
 
-Python 3.12. Run from the repository root in an isolated environment.
+Use Python 3.12 and Bash. From the repository root, create an isolated environment and install the dependencies once.
 
 ~~~sh
+python3.12 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
-python sources/build.py
-python sources/package.py
 ~~~
+
+With the environment active, build and test the family in one command.
+
+~~~sh
+bash sources/build.sh
+~~~
+
+The script builds the static, variable and web fonts and the two Google Fonts candidates. It checks the fonts, regenerates the offline specimen and ZIP, and updates SHA256SUMS. Run it in a clean checkout because it replaces generated files. For detailed test coverage, see [QA](qa/RESULTS.md).
+
+Con Python 3.12 y el entorno activo, ejecuta `bash sources/build.sh` desde la raíz del repositorio. El proceso regenera las fuentes, las pruebas de cobertura, el probador local, el ZIP y su suma de verificación.
 
 The Python sources construct the outlines, metrics, kerning, marks and variable masters. This project uses AI-assisted drawing and code generation. See AUTHORS.txt. The font files are under the SIL OFL 1.1. Include the copyright and license when redistributing them. No reserved font names are declared.
 

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iacute" format="2">
+  <advance width="315"/>
+  <unicode hex="00ED"/>
+  <outline>
+    <contour>
+      <point x="84" y="0" type="line"/>
+      <point x="84" y="520" type="line"/>
+      <point x="230" y="520" type="line"/>
+      <point x="230" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="647" type="line"/>
+      <point x="219" y="776" type="line"/>
+      <point x="263" y="708" type="line"/>
+      <point x="157" y="579" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic" format="2">
+  <advance width="507"/>
+  <unicode hex="0138"/>
+  <outline>
+    <contour>
+      <point x="9" y="0" type="line"/>
+      <point x="101" y="520" type="line"/>
+      <point x="122" y="520" type="line"/>
+      <point x="30" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="47" y="199" type="line"/>
+      <point x="463" y="534" type="line"/>
+      <point x="475" y="518" type="line"/>
+      <point x="59" y="183" type="line"/>
+    </contour>
+    <contour>
+      <point x="232" y="328" type="line"/>
+      <point x="411" y="4" type="line"/>
+      <point x="392" y="-8" type="line"/>
+      <point x="213" y="316" type="line"/>
+    </contour>
+  </outline>
+</glyph>

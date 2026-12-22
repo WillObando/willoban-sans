@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="2">
+  <advance width="622"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="3" y="-36" type="line"/>
+      <point x="519" y="-36" type="line"/>
+      <point x="493" y="-182" type="line"/>
+      <point x="-23" y="-182" type="line"/>
+    </contour>
+  </outline>
+</glyph>

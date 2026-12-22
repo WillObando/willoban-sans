@@ -24,6 +24,14 @@ La RC2 incluye 31 ejemplos de idioma y cero tachado opcional. Abre [la comparaci
 - `documentation/characters.txt` — 1018 Unicode entries per style, including spaces and combining marks. Latin script. No Greek or Cyrillic alphabet.
 - `submission` — Separate naming build for Google Fonts review only. Do not install alongside the main release. No approval or endorsement is implied.
 
+## Editable sources / Fuentes editables
+
+[Roman designspace](sources/WillObanSans-Roman.designspace) · [Italic designspace](sources/WillObanSans-Italic.designspace) · [UFO build and verification](sources/README.md)
+
+Each designspace links three editable UFO 3 masters at weights 100, 400 and 900. The catalog menu name is **Will Oban Sans**. Run `python sources/build_editable.py` with the [editable build dependencies](sources/requirements-editable.txt) to compile directly from those masters.
+
+Cada archivo de diseño enlaza tres maestros UFO editables. Para compilar sus cambios, sigue las [instrucciones de edición](sources/README.md). El proceso que sigue usa el generador original de la RC2.
+
 ## Build / Compilación
 
 Use Python 3.12 and Bash. From the repository root, create an isolated environment and install the dependencies once.

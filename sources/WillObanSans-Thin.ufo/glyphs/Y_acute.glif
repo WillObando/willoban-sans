@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute" format="2">
+  <advance width="581"/>
+  <unicode hex="00DD"/>
+  <outline>
+    <contour>
+      <point x="301" y="330" type="line"/>
+      <point x="301" y="326"/>
+      <point x="298" y="323" type="qcurve"/>
+      <point x="295" y="320"/>
+      <point x="291" y="320" type="qcurve"/>
+      <point x="286" y="320"/>
+      <point x="283" y="323" type="qcurve"/>
+      <point x="280" y="326"/>
+      <point x="280" y="330" type="qcurve"/>
+      <point x="280" y="334"/>
+      <point x="283" y="337" type="qcurve"/>
+      <point x="286" y="340"/>
+      <point x="291" y="340" type="qcurve"/>
+      <point x="295" y="340"/>
+      <point x="298" y="337" type="qcurve"/>
+      <point x="301" y="334"/>
+      <point x="301" y="330" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="39" y="706" type="line"/>
+      <point x="299" y="336" type="line"/>
+      <point x="282" y="336" type="line"/>
+      <point x="542" y="706" type="line"/>
+      <point x="559" y="694" type="line"/>
+      <point x="299" y="324" type="line"/>
+      <point x="282" y="324" type="line"/>
+      <point x="22" y="694" type="line"/>
+    </contour>
+    <contour>
+      <point x="301" y="330" type="line"/>
+      <point x="301" y="0" type="line"/>
+      <point x="280" y="0" type="line"/>
+      <point x="280" y="330" type="line"/>
+    </contour>
+    <contour>
+      <point x="253" y="801" type="line"/>
+      <point x="398" y="930" type="line"/>
+      <point x="411" y="914" type="line"/>
+      <point x="266" y="785" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniAB53" format="2">
+  <advance width="532"/>
+  <unicode hex="AB53"/>
+  <outline>
+    <contour>
+      <point x="71" y="525" type="line"/>
+      <point x="479" y="-167" type="line"/>
+      <point x="461" y="-177" type="line"/>
+      <point x="53" y="515" type="line"/>
+    </contour>
+    <contour>
+      <point x="479" y="515" type="line"/>
+      <point x="71" y="-177" type="line"/>
+      <point x="53" y="-167" type="line"/>
+      <point x="461" y="525" type="line"/>
+    </contour>
+  </outline>
+</glyph>

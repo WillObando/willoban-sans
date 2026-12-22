@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chi" format="2">
+  <advance width="628"/>
+  <unicode hex="03A7"/>
+  <outline>
+    <contour>
+      <point x="151" y="706" type="line"/>
+      <point x="532" y="6" type="line"/>
+      <point x="513" y="-6" type="line"/>
+      <point x="131" y="694" type="line"/>
+    </contour>
+    <contour>
+      <point x="653" y="694" type="line"/>
+      <point x="25" y="-6" type="line"/>
+      <point x="10" y="6" type="line"/>
+      <point x="639" y="706" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance width="307"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="97" y="501" type="line"/>
+      <point x="197" y="726" type="line"/>
+      <point x="331" y="688" type="line"/>
+      <point x="232" y="463" type="line"/>
+    </contour>
+  </outline>
+</glyph>

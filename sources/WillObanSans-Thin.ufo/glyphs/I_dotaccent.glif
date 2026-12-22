@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="394"/>
+  <unicode hex="0130"/>
+  <outline>
+    <contour>
+      <point x="53" y="700" type="line"/>
+      <point x="341" y="700" type="line"/>
+      <point x="341" y="679" type="line"/>
+      <point x="53" y="679" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="700" type="line"/>
+      <point x="208" y="0" type="line"/>
+      <point x="186" y="0" type="line"/>
+      <point x="186" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="53" y="21" type="line"/>
+      <point x="341" y="21" type="line"/>
+      <point x="341" y="0" type="line"/>
+      <point x="53" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="212" y="845" type="line"/>
+      <point x="212" y="836"/>
+      <point x="208" y="830" type="qcurve"/>
+      <point x="203" y="824"/>
+      <point x="197" y="824" type="qcurve"/>
+      <point x="191" y="824"/>
+      <point x="186" y="830" type="qcurve"/>
+      <point x="182" y="836"/>
+      <point x="182" y="845" type="qcurve"/>
+      <point x="182" y="854"/>
+      <point x="186" y="860" type="qcurve"/>
+      <point x="191" y="866"/>
+      <point x="197" y="866" type="qcurve"/>
+      <point x="203" y="866"/>
+      <point x="208" y="860" type="qcurve"/>
+      <point x="212" y="854"/>
+      <point x="212" y="845" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

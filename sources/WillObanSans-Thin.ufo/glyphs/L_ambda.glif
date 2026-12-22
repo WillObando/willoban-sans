@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambda" format="2">
+  <advance width="685"/>
+  <unicode hex="039B"/>
+  <outline>
+    <contour>
+      <point x="353" y="690" type="line"/>
+      <point x="353" y="685"/>
+      <point x="350" y="682" type="qcurve"/>
+      <point x="347" y="679"/>
+      <point x="343" y="679" type="qcurve"/>
+      <point x="338" y="679"/>
+      <point x="335" y="682" type="qcurve"/>
+      <point x="332" y="685"/>
+      <point x="332" y="690" type="qcurve"/>
+      <point x="332" y="694"/>
+      <point x="335" y="697" type="qcurve"/>
+      <point x="338" y="700"/>
+      <point x="343" y="700" type="qcurve"/>
+      <point x="347" y="700"/>
+      <point x="350" y="697" type="qcurve"/>
+      <point x="353" y="694"/>
+      <point x="353" y="690" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="53" y="4" type="line"/>
+      <point x="333" y="693" type="line"/>
+      <point x="352" y="693" type="line"/>
+      <point x="632" y="4" type="line"/>
+      <point x="613" y="-4" type="line"/>
+      <point x="333" y="686" type="line"/>
+      <point x="352" y="686" type="line"/>
+      <point x="72" y="-4" type="line"/>
+    </contour>
+  </outline>
+</glyph>

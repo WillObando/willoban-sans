@@ -1,0 +1,52 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prueba de lectura</title><link rel="stylesheet" href="fonts/web/WillObanSans.css">
+<style>*{box-sizing:border-box}body{max-width:920px;margin:auto;background:#f7f5ec;color:#13263c;padding:4vw;font:16px/1.52 system-ui}h1{font-size:clamp(26px,5vw,46px);line-height:1.12}nav,footer{display:flex;gap:1em;flex-wrap:wrap;align-items:center}select,button{border:1px solid #14263c;border-radius:24px;font:inherit;padding:.5em 1em;background:transparent;color:inherit;max-width:100%}button{cursor:pointer}button:hover,button.active{background:#d2fc75}section{padding:1.3em;background:white;margin:1.2em 0;overflow-wrap:anywhere}section p{margin:.45em 0}aside{padding:1em 0}a{color:inherit}small{font-size:14px}#answer{font-weight:700}</style>
+<h1>¿Cuál lees con más facilidad?</h1>
+<p>Compara WillOban Sans con la fuente sans serif predeterminada de este navegador. El orden cambia al azar. Ambas muestras tienen el mismo tamaño en píxeles. Observa los acentos y distingue las letras de las cifras antes de elegir.</p>
+<nav><label>Idioma <select id="lang"></select></label><label>Tamaño <select id="size"><option>14</option><option selected>18</option><option>24</option><option>36</option></select> px</label><label><input id="it" type="checkbox"> Cursiva</label></nav>
+<main></main>
+<footer><button disabled>A</button><button disabled>B</button><button disabled>Sin preferencia</button></footer>
+<aside id="answer" aria-live="polite"></aside>
+<button id="restart">Nueva comparación</button> <a href="index.html">Volver al probador</a>
+<p><small>La selección permanece en esta pantalla. No se recogen datos personales. Esta comparación informal no representa una calificación oficial.</small></p>
+<script>
+const texts={
+  "es": "¡Mañana! ¿Quién pidió piña y té?",
+  "pt": "Ação, coração, pão e saúde.",
+  "fr": "À Noël, l’élève goûte un œuf à la coque.",
+  "it": "È già l’ora del caffè.",
+  "ro": "În țară, șase copii învață.",
+  "ca": "L’illa, el col·legi, la il·lusió. Ŀ ŀ",
+  "gl": "Mañá imos á praia.",
+  "oc": "Occità, cançon, país.",
+  "rm": "Grischun, Svizra, chasa.",
+  "la": "Ā Ē Ī Ō Ū Æ Œ Veni, vidi, vici.",
+  "en": "The quick brown fox jumps over the lazy dog.",
+  "ang": "Hwæt! Þæt ðā ƿynn Ƿ Æ ǣ Ȝȝ",
+  "de": "Grüße aus Köln. Straße, groß, ẞ.",
+  "nl": "IJsland, Ĳssel, één, geëerd.",
+  "af": "ŉ Mens met ’n wêreld vol idees.",
+  "sv": "Ångström, öar och älgar.",
+  "da": "Rødgrød med fløde.",
+  "nb": "Blåbær, snø og fjell.",
+  "nn": "Eg høyrer sjøen.",
+  "is": "Þjóð, ævi, jökull, ferð.",
+  "fo": "Føroyar, á, í, ý, ð, æ, ø.",
+  "fy": "Fryslân, sûker, bûter.",
+  "lb": "Lëtzebuerg, schéin, Äppel.",
+  "vi": "Đường phố Hà Nội, tiếng Việt.",
+  "cy": "Cymru, ŵyl, ŷd.",
+  "pl": "Zażółć gęślą jaźń.",
+  "tr": "İstanbul, İzmir, ı, ç, ş, ğ.",
+  "cs": "Příliš žluťoučký kůň.",
+  "sk": "Ľudia, kôň, dĺžka, šťastie.",
+  "ga": "Éire, sláinte, á é í ó ú.",
+  "ht": "Kreyòl ayisyen, lekòl, mèsi."
+};
+const $=s=>document.querySelector(s),lang=$('#lang'),size=$('#size'),it=$('#it'),buttons=[...document.querySelectorAll('footer button')];let pos;
+let names=new Intl.DisplayNames(['es'],{type:'language'});
+for(let k in texts)lang.add(new Option(names.of(k)+' ('+k+')',k));
+function update(){pos=crypto.getRandomValues(new Uint8Array(1))[0]%2;$('#answer').textContent='';$('main').replaceChildren();buttons.forEach(b=>{b.disabled=false;b.className=''});
+for(let i=0;i<=1;i++){const row=document.createElement('section');row.innerHTML='<strong>'+('AB'[i])+'</strong><p></p><p></p>';let [p,q]=row.querySelectorAll('p');p.textContent=texts[lang.value];q.textContent='Il1 · O0 · rn m · 12.840,65 · 01/10/2026';for(const t of [p,q]){t.lang=lang.value;t.style.fontFamily=i===pos?'"WillOban Sans"':'sans-serif';t.style.fontSize=size.value+'px';t.style.fontStyle=it.checked?'italic':'normal'}$('main').append(row)}}
+buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.disabled=true);b.className='active';$('#answer').textContent='WillOban Sans era la opción '+('AB'[pos])+'. '+(i===2?'No indicaste preferencia.':'Elegiste '+('AB'[i])+'.')});
+Promise.all(['400 18px','italic 400 18px'].map(s=>document.fonts.load(s+' "WillOban Sans"'))).then(()=>{lang.onchange=size.onchange=it.onchange=$('#restart').onclick=update;update()}).catch(()=>{$('#answer').textContent='Faltan los archivos de fuente. Descomprime el proyecto completo.'});
+</script></html>

@@ -1,0 +1,77 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prueba WillOban Sans de William Obando y descarga gratis la familia variable con nueve pesos y sus cursivas. TTF y WOFF2 bajo licencia SIL OFL 1.1."><meta property="og:title" content="WillOban Sans · William Obando"><meta property="og:description" content="Nueve pesos y sus cursivas. Prueba las 31 muestras de idioma o escribe la tuya."><meta name="theme-color" content="#14263c"><title>WillOban Sans · William Obando</title>
+<link rel="stylesheet" href="fonts/web/WillObanSans.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ec;color:#14263c;font:420 17px/1.5 'WillOban Sans',sans-serif;font-synthesis:none}header,section,footer{padding:3.6vw 6vw}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header{padding-block:20px}strong{font-weight:730}button,select,a{color:inherit;background:none;border:1px solid;border-radius:60px;padding:9px 18px;font:inherit;text-decoration:none;cursor:pointer}a:hover,button:hover,button[aria-pressed=true]{background:#d2fc75;color:#14263c}section:nth-of-type(1){background:#14263c;color:#f7f5ec}h1{font-weight:580;letter-spacing:-.045em;font-size:12.1vw;line-height:1.03;margin:4vw 0 5vw;color:#d2fc75}h2{font-size:clamp(30px,4vw,68px);font-weight:550;letter-spacing:-.03em;margin:0 0 .45em}p{max-width:59ch}nav{justify-content:flex-start;font-size:16px}input{accent-color:#254fbb;vertical-align:middle;max-width:32vw}output{display:inline-block;width:4ch}article{margin-top:22px;border-block:1px solid;padding:3vw 0 5vw;font-size:6vw;line-height:1.22;overflow-wrap:anywhere;white-space:pre-wrap;min-height:180px}article:focus{outline:2px solid #254fbb;outline-offset:6px}small{font-size:14px;letter-spacing:.03em}.lime{background:#d2fc75}.pair{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.glyphs{overflow-wrap:anywhere;font-size:clamp(23px,3.9vw,72px);line-height:1.34}.line{display:flex;align-items:baseline;gap:3vw;padding:.25em 0;border-bottom:1px solid #14263c44;font-size:clamp(20px,3vw,50px)}.line small{width:6ch}.line em{margin-left:auto}footer{background:#14263c;color:white}em{font-style:italic}#reset{border:0;text-decoration:underline}button:focus-visible,a:focus-visible{outline:3px solid #386dfa}
+@media(max-width:700px){body{font-size:16px}.pair{grid-template-columns:1fr}section,footer{padding-block:32px}nav{gap:12px}header{padding-block:13px}.line{font-size:5.2vw}.line small{font-size:12px}article{font-size:10vw;padding-block:24px}.row{gap:12px}h1{margin-block:36px}a,button{padding:8px 14px}}
+select{appearance:none;max-width:100%;padding-right:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 12'%3E%3Cpath d='M2 3L8 9L14 3' stroke='%2314263c' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center/14px}
+section:first-of-type a{background:#d2fc75;color:#14263c;border:0;font-weight:640}
+section:first-of-type a:hover{background:white}footer a{border:0;padding:0;text-decoration:underline}h1{font-size:11.85vw}
+details{padding:18px 0;border-top:1px solid #14263c55}summary{cursor:pointer;font-weight:650}details p{max-width:75ch}#examples{margin:8px 12px 8px 0}#sample{overflow-wrap:anywhere}
+</style>
+<header><strong>WillOban</strong><button id="language" lang="en">English</button></header>
+<section><div class="row"><span data-en="Latin type family">Familia tipográfica latina</span><span>100 — 900  /  1.0 RC2</span></div><h1>WillOban Sans</h1><div class="row"><span data-en="Nine weights. Two styles. One variable axis.">Nueve pesos. Dos estilos. Un eje variable.</span><a href="WillObanSans-Fonts.zip" download data-en="Free download · ZIP">Descargar gratis · ZIP</a></div></section>
+<section><h2 data-en="Try your own words">Prueba con tus palabras</h2><p data-en="Edit the sample below and move the sliders to compare settings.">Escribe sobre la muestra y mueve los controles para comparar.</p>
+<nav><label><span data-en="Weight">Peso</span> <input id="w" type="range" min="100" max="900" value="500"> <output id="wo">500</output></label>
+<label><span data-en="Size">Tamaño</span> <input type="range" id="sz" min="12" max="168" value="64"> <output id="so">64</output>px</label>
+<button id="it" aria-pressed="false"><em data-en="Italic">Cursiva</em></button><button id="reset" data-en="Reset">Restablecer</button></nav>
+<p><label><span data-en="Language sample">Muestra de idioma</span> <select id="examples"></select></label> <label><input type="checkbox" id="zero"> <span data-en="Slashed zero">Cero tachado</span></label></p>
+<article contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Texto / Text" id="sample" spellcheck="false">¿Qué cambia cuando miramos de cerca?</article></section>
+<section class="lime"><h2 data-en="The family">La familia</h2><div id="weights"></div></section>
+<section><div class="pair"><div><small data-en="Editorial">Editorial</small><h2 data-en="See to Improve">Ver para mejorar</h2><p data-en="At seven in the morning, the first rays of sunlight reach the peaks. From the city, a narrow ribbon of snow marks the edge of the Andes.">A las siete de la mañana, los primeros rayos de sol iluminan las cumbres. Desde la ciudad, una franja de nieve dibuja el borde de los Andes.</p><em>William Obando</em></div><div><small data-en="Figures">Cifras</small><h2>0123456789</h2><div class="line">Santiago <em>12.840</em></div><div class="line">Bogotá <em>09.375</em></div><div class="line">São Paulo <em>11.092</em></div></div></div></section>
+<section class="lime"><h2 data-en="Selected characters">Selección de caracteres</h2><div class="glyphs">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>ÁÉÍÓÚ Ü ç ß ã Å æ Œ ğ ș Ż ế ợ<br>¿? ¡! @ # % € $ £ ¥ → ½ ¾ ±</div></section>
+<section><h2 data-en="Using the fonts">Cómo usar las fuentes</h2>
+<details open><summary data-en="Which files should I install?">¿Qué archivos instalo?</summary><p data-en="Unzip the download. Install both variable TTFs if your app supports variable fonts, or choose individual styles from the ttf folder. Avoid installing both sets. For the web, use the two WOFF2 files and the CSS in the web folder.">Descomprime el ZIP. Si tu aplicación admite fuentes variables, instala los dos TTF de la carpeta variable. También puedes elegir estilos individuales de la carpeta ttf. Evita instalar los dos conjuntos a la vez. Para la web, usa los dos WOFF2 y el CSS de la carpeta web.</p></details>
+<details><summary data-en="Can I use it commercially?">¿Puedo usarla en proyectos comerciales?</summary><p data-en="Yes. The SIL Open Font License 1.1 allows commercial use. Include the license and copyright notice when redistributing the font. You may not sell the font on its own.">Sí. La licencia SIL OFL 1.1 permite el uso comercial. Conserva la licencia y el aviso de derechos al redistribuir la fuente. No se permite vender la fuente por sí sola.</p></details>
+<details><summary data-en="About this release">Sobre esta versión</summary><p data-en="This release candidate includes 1,018 Unicode code points and 31 language samples. William Obando directed the project with AI assistance for drawing and programming. Test it in your application before a print run.">Esta versión de prueba incluye 1.018 puntos de código Unicode y 31 muestras de idioma. William Obando dirigió el proyecto con asistencia de IA para el dibujo y la programación. Prueba la fuente en tu aplicación antes de imprimir una tirada.</p></details></section>
+<footer>William Eduard Obando Tirado <a href="OFL.txt">SIL Open Font License 1.1</a></footer>
+<script>
+const $=id=>document.getElementById(id),box=$('sample'),w=$('w'),sz=$('sz'),it=$('it');
+let en=false;
+for(const [i,s] of ['Thin','ExtraLight','Light','Regular','Medium','SemiBold','Bold','ExtraBold','Black'].entries()){
+const el=document.createElement('div');el.className='line';el.style.fontWeight=(i+1)*100;el.innerHTML='<small>'+((i+1)*100)+'</small>'+s+'<em>WillOban</em>';$('weights').append(el)}
+function draw(){box.style.fontWeight=w.value;box.style.fontSize=sz.value+'px';box.style.fontStyle=it.getAttribute('aria-pressed')==='true'?'italic':'normal';$('wo').value=w.value;$('so').value=sz.value}
+function start(){sz.value=Math.min(88,Math.round(innerWidth*.098));w.value=500;it.setAttribute('aria-pressed','false');draw()}
+w.oninput=sz.oninput=draw;it.onclick=()=>{it.setAttribute('aria-pressed',it.getAttribute('aria-pressed')!=='true');draw()};
+const phrases=['¿Qué cambia cuando miramos de cerca?','What changes when we look closer?'];
+$('reset').onclick=()=>{box.textContent=phrases[+en];start()};
+$('language').onclick=()=>{if(box.textContent===phrases[+en])box.textContent=phrases[+!en];en=!en;document.documentElement.lang=en?'en':'es';$('language').textContent=en?'Español':'English';$('language').lang=en?'es':'en';document.querySelectorAll('[data-en]').forEach(x=>{x.dataset.es??=x.textContent;x.textContent=en?x.dataset.en:x.dataset.es})};start()
+const texts={
+  "es": "¡Mañana! ¿Quién pidió piña y té?",
+  "pt": "Ação, coração, pão e saúde.",
+  "fr": "À Noël, l’élève goûte un œuf à la coque.",
+  "it": "È già l’ora del caffè.",
+  "ro": "În țară, șase copii învață.",
+  "ca": "L’illa, el col·legi, la il·lusió. Ŀ ŀ",
+  "gl": "Mañá imos á praia.",
+  "oc": "Occità, cançon, país.",
+  "rm": "Grischun, Svizra, chasa.",
+  "la": "Ā Ē Ī Ō Ū Æ Œ Veni, vidi, vici.",
+  "en": "The quick brown fox jumps over the lazy dog.",
+  "ang": "Hwæt! Þæt ðā ƿynn Ƿ Æ ǣ Ȝȝ",
+  "de": "Grüße aus Köln. Straße, groß, ẞ.",
+  "nl": "IJsland, Ĳssel, één, geëerd.",
+  "af": "ŉ Mens met ’n wêreld vol idees.",
+  "sv": "Ångström, öar och älgar.",
+  "da": "Rødgrød med fløde.",
+  "nb": "Blåbær, snø og fjell.",
+  "nn": "Eg høyrer sjøen.",
+  "is": "Þjóð, ævi, jökull, ferð.",
+  "fo": "Føroyar, á, í, ý, ð, æ, ø.",
+  "fy": "Fryslân, sûker, bûter.",
+  "lb": "Lëtzebuerg, schéin, Äppel.",
+  "vi": "Đường phố Hà Nội, tiếng Việt.",
+  "cy": "Cymru, ŵyl, ŷd.",
+  "pl": "Zażółć gęślą jaźń.",
+  "tr": "İstanbul, İzmir, ı, ç, ş, ğ.",
+  "cs": "Příliš žluťoučký kůň.",
+  "sk": "Ľudia, kôň, dĺžka, šťastie.",
+  "ga": "Éire, sláinte, á é í ó ú.",
+  "ht": "Kreyòl ayisyen, lekòl, mèsi."
+};
+const list=$('examples');list.add(new Option('—',''));let labels=new Intl.DisplayNames(['es'],{type:'language'});
+for(const k in texts)list.add(new Option(labels.of(k)+' ('+k+')',k));
+list.onchange=()=>{if(list.value){box.lang=list.value;box.textContent=texts[list.value]+'  ·  I l 1 O 0'}};
+$('zero').onchange=()=>box.style.fontVariantNumeric=$('zero').checked?'slashed-zero':'normal';
+$('reset').addEventListener('click',()=>{list.value='';box.lang=en?'en':'es';$('zero').checked=false;$('zero').onchange()});
+$('language').addEventListener('click',()=>{labels=new Intl.DisplayNames([en?'en':'es'],{type:'language'});for(let o of list.options)if(o.value)o.textContent=labels.of(o.value)+' ('+o.value+')'});
+</script></html>

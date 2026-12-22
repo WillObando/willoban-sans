@@ -1,0 +1,7 @@
+fonttools==4.69.1
+skia-pathops==0.9.2
+brotli==1.2.0
+opentype-sanitizer==9.2.0
+glyphsets==1.1.0
+uharfbuzz==0.57.0
+hyperglot==0.8.1

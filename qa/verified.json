@@ -1,0 +1,218 @@
+[
+  {
+    "file": "fonts/ttf/WillObanSans-Black.ttf",
+    "sha256": "d7843c4e5f79598b12de04eae4e000b88c774e7ab8e9f77aaa74e4cfbec5076c",
+    "family": "WillOban Sans Black",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 900
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-BlackItalic.ttf",
+    "sha256": "1be7c51d9ab17e97f80636fb80ad2da4b475e31eb9a9aed15c5cddba1fc33799",
+    "family": "WillOban Sans Black",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 900
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Bold.ttf",
+    "sha256": "d155ecb7f2e1c041c1687076f8122e352d5427d01f660d854449d8e0c1100c4f",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 700
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-BoldItalic.ttf",
+    "sha256": "d1f332cbbf1d337aaa6a2bba7b2e3e8ff3a4c99d6868ef37ea60ca1daeaec517",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 700
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-ExtraBold.ttf",
+    "sha256": "6c0a1147a4f2e680e94483854303fcdd990d893b4cfd689aa6a9abcf73a26042",
+    "family": "WillOban Sans ExtraBold",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 800
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-ExtraBoldItalic.ttf",
+    "sha256": "f633e00b2c5fe3dfd756793228431a59b04ecbd455a2d470963eab7c00970b7e",
+    "family": "WillOban Sans ExtraBold",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 800
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-ExtraLight.ttf",
+    "sha256": "3606b18403234e94d9f0eef3ea32648644b54a841949c450670e76f5f85e043f",
+    "family": "WillOban Sans ExtraLight",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 200
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-ExtraLightItalic.ttf",
+    "sha256": "931e9dcf2e7258155c593666dd16ccf15fdd9a0c9d0ef9b842d569592cf02c8a",
+    "family": "WillOban Sans ExtraLight",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 200
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Italic.ttf",
+    "sha256": "1ea7f43570728a81ef18b7f01a993d69526331930e048368cc9a1e2927e0c063",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 400
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Light.ttf",
+    "sha256": "ae29ef19d83a48649a31ccf3996feddaf1fd113ddb409758358aac2636558660",
+    "family": "WillOban Sans Light",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 300
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-LightItalic.ttf",
+    "sha256": "a6d236ec82ca7b37337783a4fae55d4f80e0bbf6770350fa0df7ae0889cc4c53",
+    "family": "WillOban Sans Light",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 300
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Medium.ttf",
+    "sha256": "30db3b3427123d38152d5b59e9aa11baccf123c481ef8d5b1c41925244103185",
+    "family": "WillOban Sans Medium",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 500
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-MediumItalic.ttf",
+    "sha256": "ab806fffee88e2bc81a73a9978aaafbaf96f2fdfe493ecc56917de274bc345d0",
+    "family": "WillOban Sans Medium",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 500
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Regular.ttf",
+    "sha256": "0e3ae27579c3e7473cfe9fb650b18d01799a53ea44d34a4d4731e265158565c6",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 400
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-SemiBold.ttf",
+    "sha256": "2f87e96d96406a5f4db6d329a19ae314b3e999d701cdbe3462721db8d2787141",
+    "family": "WillOban Sans SemiBold",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 600
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-SemiBoldItalic.ttf",
+    "sha256": "6f6848c68d1eb9518cc61879ccb907d607c192d0f73a58c304547c9186a49b08",
+    "family": "WillOban Sans SemiBold",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 600
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-Thin.ttf",
+    "sha256": "974af2577f53896ecaa1d1e6de9a83e21dc8af01c56eb73a656bb98c733fd065",
+    "family": "WillOban Sans Thin",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 100
+  },
+  {
+    "file": "fonts/ttf/WillObanSans-ThinItalic.ttf",
+    "sha256": "31380ffe97d218671ddb88f3a5a00c4642197eb88a98de3bfab436fbecabf2ca",
+    "family": "WillOban Sans Thin",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": 100
+  },
+  {
+    "file": "fonts/variable/WillObanSans-Italic[wght].ttf",
+    "sha256": "e2b1327a19f080cc85f18a9d194a58b7a83f5e1822572d23dea1aac3b7d41656",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  },
+  {
+    "file": "fonts/variable/WillObanSans[wght].ttf",
+    "sha256": "9891a7bf324f9e9e61b4e8140342e6c8e02cc2e6c05197349ef7895d1f39ebdc",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  },
+  {
+    "file": "fonts/web/WillObanSans.woff2",
+    "sha256": "2f7553a40b1b8f767dd3eb9ee2a38536698e4aeaaf81643fc9f34bab332e3438",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  },
+  {
+    "file": "fonts/web/WillObanSansItalic.woff2",
+    "sha256": "126e74e8ed5bb36a5b54817020ab089943a1b614f6cd3e77ebf3ca821a7a9dea",
+    "family": "WillOban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  },
+  {
+    "file": "submission/WillObanSans-Italic[wght].ttf",
+    "sha256": "e47161cb590eaef323b3f74a1716b31b2491cb4869beade88d131a4e475485c9",
+    "family": "Will Oban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  },
+  {
+    "file": "submission/WillObanSans[wght].ttf",
+    "sha256": "039b10f5f78492ec31823a9545bcbc9fb8c5c1cfd1ff7708fd1139763e354cd0",
+    "family": "Will Oban Sans",
+    "characters": 1018,
+    "core": 319,
+    "OTS": "PASS",
+    "axis": "100\u2013900"
+  }
+]

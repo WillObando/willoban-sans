@@ -1,0 +1,8 @@
+555 551 (555, 555)
+24 31 2604 0 0 [] []
+Core 319 319
+Plus 110 110
+Beyond 134 134
+Vietnamese 231 231
+zero + mkmk 24
+Base + auxiliary, NFC + NFD: 26640
